@@ -1,0 +1,13 @@
+﻿编号,内容,中文图注,来源版本
+Figure_1,案例引导的分子优化流程与两个靶点的找回表现,A–C：案例库、相似性检索、候选生成与修正、筛选和数据划分。D–F：相关案例组分别与规则迁移、无案例直接生成和匹配随机案例比较。柱为20个保留划分的均值，误差线为标准差，点为各划分；采用双侧配对 t 检验。,manuscript-figures-2026-12-04-v8-reference-style
+Figure_2,另一蛋白、全蛋白和同家族参考案例的迁移效果,A/B：FXa 与 A2A 互为参考；C/D：使用排除目标蛋白后的全蛋白库；E/F：使用其他蛋白酶或其他 GPCR。每个面板按当前定稿的20个配对编号比较，随机组匹配参考蛋白及案例类别。柱为均值，误差线为标准差；图中 p 值为双侧 Wilcoxon 符号秩检验。,manuscript-figures-2026-12-04-v8-reference-style
+Figure_3,NaV1.5 与 GABA受体的湿实验数据,A–D：NaV1.5 代表性膜片钳记录、40 μM 下抑制率和两组浓度–响应曲线；E–H：α1β2 GABAA 受体的电流记录、9a/9d 效价变化及 9 系列单浓度功能响应。15a 的 ASC -1 为对照，-2 为加药后。结构和曲线由实验室实验数据整理，沿用各面板的实验误差定义。,manuscript-figures-2026-12-04-v8-reference-style
+Figure_4,实验系列扩展与 in-house 活性悬崖找回,A–G：NaV 和 GABA 相关系列的结构与功能实验结果。H/I：由两篇实验室论文数据构建的 in-house 活性悬崖库，比较本方法、无案例直接生成与同案例规则迁移。生成组为10次重复，柱为起点找回率的均值，误差线为标准差；规则组为固定基准。,manuscript-figures-2026-12-04-v8-reference-style
+Figure_5,7i→9a：实验响应、分子对接与膜环境分子动力学,A–C：7i→9a 的结构变化、10 μM 下功能增强及柔性对接评分。D–G：Asn265 接触、共有骨架 RMSD、氢键占有率与残基接触。H/I：0.2 ns 分块 MM/GBSA 端点能量及分项。每个体系经1.1 ns 分阶段平衡后进行1 ns 生产模拟，分析100帧。,manuscript-figures-2026-12-04-v8-reference-style
+Figure_6,案例利用、五模型耗时及候选筛选分析,A/B：被引用案例中的结构改动利用率；C/D：五模型每起点调用耗时；E：候选筛选顺序；F–I：逐步筛选的起点结果分解；J–L：最终候选的找回率随阈值变化；M–O：最终候选保留率。运行时间包含成功初稿与修正调用。F–I 使用保存的生成历史，J–O 使用固定最终候选。,manuscript-figures-2026-12-04-v8-reference-style
+Supplementary_Figure_1,SMILES 与原子编辑输出格式比较,A/B：同一批起点、相同顺序的10个参考案例、相同候选及修正预算下，SMILES 与原子编辑输出的找回率。C/D：对应每起点调用时间。20个保留划分配对，误差线为标准差；双侧配对 t 检验。,manuscript-figures-2026-12-04-v8-reference-style
+Supplementary_Figure_2,全蛋白参考库的类别组成,"A：741个蛋白靶点的类别；B：分子在蛋白类别中的成员归属。数据来自 ChEMBL 37 人源单蛋白 Ki 记录，经同实验测定条件下的分子对整理得到。全局去重分子85,936个，类别成员归属计数88,879，分子可属于多个类别。",manuscript-figures-2026-12-04-v8-reference-style
+Supplementary_Figure_3,5、10、15 个参考案例的比较,对相同20个保留划分比较5、10、15个参考案例。固定最终 Top10 候选及候选筛选标准，柱为逐轮找回率均值，误差线为标准差，连线连接同一划分。pW 为双侧配对 Wilcoxon 检验。,manuscript-figures-2026-12-04-v8-reference-style
+Supplementary_Figure_4,成功找回的 in-house 结构优化关系,A：NaV1.5 成功找回的3个优化关系；B：GABA 成功找回的7个优化关系。红色为在10次生成重复中至少被找回一次的优化产物，箭头标注找回次数。相同化合物合并为节点，箭头表示独立评估的起点–产物关系。,manuscript-figures-2026-12-04-v8-reference-style
+Supplementary_Figure_5,最终候选的 QED × SA 联合阈值热图,固定20轮最终 Top10 候选，相似度门槛保持0.70，联合改变 QED 最大下降幅度和 SA 最大增加幅度。颜色及数值表示逐轮等权平均找回率，方框标出默认组合。Off 表示取消对应的单项性质筛选。,manuscript-figures-2026-12-04-v8-reference-style
+Supplementary_Figure_6,9e→9j 的对接与分子动力学分析,9e/9j 的实验响应与对接评分、27原子共有骨架 RMSD、残基接触占有率、直接蛋白–配体氢键和 MM/GBSA 分析。每个体系采用1.1 ns 分阶段平衡与1 ns 生产模拟，按相同标准分析100帧。,manuscript-figures-2026-12-04-v8-reference-style
